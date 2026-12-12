@@ -61,7 +61,7 @@
 
   <h3>4. Connexions à internet</h3>
   <ul>
-    <li><strong>Vérification de la version d'essai</strong> : au démarrage, si internet est disponible, l'application télécharge un petit fichier public
+    <li><strong>Vérification de la version d'essai</strong> (uniquement pour la version installée en dehors de Google Play ; la version Google Play ne se connecte jamais à internet) : au démarrage, si internet est disponible, l'application télécharge un petit fichier public
       (<code>licence.txt</code>, hébergé sur GitHub) qui contient la date de fin de l'essai. <strong>Aucune donnée vous concernant n'est envoyée</strong> ;
       comme pour toute page web, GitHub reçoit techniquement l'adresse IP de l'appareil (voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>).</li>
     <li><strong>Scanner de documents de Google</strong> : la prise de vue et le recadrage utilisent le module « ML Kit Document Scanner » des services Google Play.
@@ -70,7 +70,7 @@
   </ul>
 
   <h3>5. Autorisations</h3>
-  <p>L'application demande uniquement l'accès à <strong>internet</strong> (pour la vérification ci-dessus). L'appareil photo est utilisé par le scanner de Google,
+  <p>La version Google Play ne demande <strong>aucun accès à internet</strong>. La version installée en dehors de Google Play demande uniquement l'accès à internet, pour la vérification ci-dessus. L'appareil photo est utilisé par le scanner de Google,
   qui ne transmet à l'application que les pages que vous validez.</p>
 
   <h3>6. Sécurité et conservation</h3>
@@ -118,14 +118,14 @@
 
   <h3>4. الاتصال بالإنترنت</h3>
   <ul>
-    <li><strong>التحقق من النسخة التجريبية</strong>: عند التشغيل، وإذا توفر الإنترنت، يحمّل التطبيق ملفاً عمومياً صغيراً (<code dir="ltr">licence.txt</code> على GitHub)
+    <li><strong>التحقق من النسخة التجريبية</strong> (فقط للنسخة المثبتة من خارج Google Play؛ أما نسخة Google Play فلا تتصل بالإنترنت أبداً): عند التشغيل، وإذا توفر الإنترنت، يحمّل التطبيق ملفاً عمومياً صغيراً (<code dir="ltr">licence.txt</code> على GitHub)
       يتضمن تاريخ انتهاء التجربة. <strong>لا تُرسَل أي معلومة تخصك</strong>؛ وكما هو الحال مع أي صفحة ويب، يتلقى GitHub تقنياً عنوان IP الخاص بالجهاز.</li>
     <li><strong>ماسح المستندات من Google</strong>: يستعمل التصوير والقص وحدة «ML Kit Document Scanner» من خدمات Google Play. تتم معالجة الصور على الجهاز،
       وقد تجمع Google معلومات تقنية تشخيصية حول هذه الوحدة وفق <a href="https://policies.google.com/privacy?hl=ar">سياسة الخصوصية</a> الخاصة بها.</li>
   </ul>
 
   <h3>5. الأذونات</h3>
-  <p>يطلب التطبيق إذن <strong>الإنترنت</strong> فقط (للتحقق المذكور أعلاه). تستعمل الكاميرا عبر ماسح Google، الذي لا يرسل للتطبيق إلا الصفحات التي تؤكدها.</p>
+  <p>نسخة Google Play <strong>لا تطلب أي إذن للاتصال بالإنترنت</strong>. أما النسخة المثبتة من خارج Google Play فتطلب إذن الإنترنت فقط للتحقق المذكور أعلاه. تستعمل الكاميرا عبر ماسح Google، الذي لا يرسل للتطبيق إلا الصفحات التي تؤكدها.</p>
 
   <h3>6. الأمان ومدة الحفظ</h3>
   <p>بما أن المعطيات تبقى على جهازك، فإن أمانها مرتبط أيضاً بأمان الهاتف (قفل الشاشة، التحديثات).
